@@ -52,6 +52,10 @@ Every plan includes:
 2. Top up credit, pick VPS or Cloud, and choose a plan and an OS.
 3. Log in over SSH or the web console.
 
+## Also from RTD Cloud
+
+- **[Realms](https://realms.in.th/)**: Minecraft server hosting for players in Thailand. Start a server and play with friends, with support from our team.
+
 Questions: [support@byteder.com](mailto:support@byteder.com)
 
 ---
@@ -64,3 +68,4 @@ Questions: [support@byteder.com](mailto:support@byteder.com)
 - จ่ายรายชั่วโมงหรือรายเดือน เป็นเงินบาท เติมเงินผ่าน PromptPay หรือ TrueMoney
 - มี REST API และ MCP ให้สั่งงานด้วยโค้ดหรือ AI
 - ดูราคาทุกแพ็กได้ที่ [byteder.com/th](https://byteder.com/th/#pricing)
+- บริการอื่นของเรา: **[Realms](https://realms.in.th/)** เช่าเซิร์ฟเวอร์ Minecraft เปิดเล่นกับเพื่อน มีทีมงานดูแล
