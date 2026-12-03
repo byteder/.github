@@ -14,8 +14,7 @@
   <a href="https://dash.byteder.com">Dashboard</a> ·
   <a href="https://byteder.com/en/#pricing">Pricing</a> ·
   <a href="https://developer.byteder.com/docs">API docs</a> ·
-  <a href="https://byteder.com/blog">Blog</a> ·
-  <a href="https://status.byteder.com">Status</a>
+  <a href="https://byteder.com/blog">Blog</a>
 </p>
 
 ---
@@ -45,7 +44,7 @@ Every plan includes:
 ## For developers
 
 - **REST API**: create API keys yourself in the dashboard and limit each key by project. See the [API docs](https://developer.byteder.com/docs).
-- **MCP**: connect Byteder to AI coding tools such as Claude Code, Cursor and VS Code through the Model Context Protocol. Setup steps are in the dashboard under [Developer → MCP](https://dash.byteder.com/developer/mcp).
+- **MCP**: connect Byteder to AI coding tools such as Claude Code, Cursor and VS Code through the Model Context Protocol. You can set it up in the [dashboard](https://dash.byteder.com) after you sign in, under Developer → MCP.
 
 ## Get started
 
